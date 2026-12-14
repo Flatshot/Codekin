@@ -1,0 +1,8 @@
+.env
+.env.*
+!.env.example
+CodeKinEnv/
+myenv/
+.idea/
+__pycache__/
+.streamlit/secrets.toml
