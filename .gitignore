@@ -6,3 +6,6 @@ myenv/
 .idea/
 __pycache__/
 .streamlit/secrets.toml
+
+# Raw downloaded code files (public CMS data; re-download rather than commit)
+data/raw/
