@@ -9,3 +9,6 @@ __pycache__/
 
 # Raw downloaded code files (public CMS data; re-download rather than commit)
 data/raw/
+
+# TF-IDF baseline output (rebuild with: python src\tfidf_baseline.py)
+results/tfidf_top10.csv
